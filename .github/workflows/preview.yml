@@ -47,6 +47,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: 5d84796d4f2888d546c388de9c562cb0
+          wranglerVersion: '4.170.0'
           command: pages deploy site --project-name=bramble-lea-k7q2 --branch=${{ env.BRANCH }} --commit-hash=${{ env.SHA }}
 
       - name: Report the address
