@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit — Bramble &amp; Lea</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Bramble &amp; Lea</a>
+    <nav aria-label="Main">
+      <a href="/">Bakes</a>
+      <a href="/visit.html" aria-current="page">Visit</a>
+      <a class="nav-cta" href="/visit.html#order">Order ahead</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-small">
+      <h1>Visit the bakery</h1>
+      <p class="lede">214 Lea Street, two doors down from the library.</p>
+    </section>
+
+    <section class="visit">
+      <div class="card">
+        <h2>Hours</h2>
+        <dl class="hours">
+          <dt>Tuesday – Friday</dt><dd>7am – 2pm</dd>
+          <dt>Saturday – Sunday</dt><dd>8am – 3pm</dd>
+          <dt>Monday</dt><dd>Closed</dd>
+        </dl>
+      </div>
+
+      <form class="card" id="order" action="#" method="post">
+        <h2>Order for pickup</h2>
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="day">Pickup day</label>
+        <select id="day" name="day">
+          <option>Tuesday</option><option>Wednesday</option><option>Thursday</option>
+          <option>Friday</option><option>Saturday</option><option>Sunday</option>
+        </select>
+        <label for="items">What would you like?</label>
+        <textarea id="items" name="items" rows="3"></textarea>
+        <button class="button" type="submit">Send order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>214 Lea Street · <a href="/">This week's bakes</a></p>
+  </footer>
+</body>
+</html>
